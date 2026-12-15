@@ -1,0 +1,6 @@
+# The repository holds the site as a zip archive of a plain static app
+# (HTML/CSS/JS, no framework or package manager). The build only unpacks it;
+# the archive's top-level "wanwan-main" folder is the site root.
+[build]
+  command = "rm -rf wanwan-main && unzip -q wanwan-main-sticker-ai-v2.zip"
+  publish = "wanwan-main"
